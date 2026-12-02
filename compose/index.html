@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Compose — Sudev Suresh Sreedevi</title>
+    <meta name="description" content="A tiny in-browser guitar: tap chords, fingerpick or strum." />
+    <!-- Easter egg: keep it out of search results. -->
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FAFAF7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0E0E0C" media="(prefers-color-scheme: dark)" />
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111111'/%3E%3Cpath d='M4 16h5l2-6 3 13 3-17 3 14 2-4h6' fill='none' stroke='%23FF5A1F' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" />
+
+    <!-- Same as the homepage: set theme + JS flag before first paint. -->
+    <script>
+      (function () {
+        var d = document.documentElement;
+        d.classList.add('js');
+        var t = null;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        d.setAttribute('data-theme', t);
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/compose-BhFyJZA3.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/global-CMfQVroD.js">
+    <link rel="stylesheet" crossorigin href="/assets/style-BJTro69s.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript><p style="padding: 24px; font-family: system-ui">This little guitar needs JavaScript.</p></noscript>
+  </body>
+</html>
